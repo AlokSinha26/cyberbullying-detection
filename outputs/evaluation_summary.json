@@ -1,0 +1,40 @@
+{
+  "best_model": "Stacking Ensemble",
+  "best_f1_weighted": 0.843,
+  "all_results": {
+    "Logistic Regression (tuned)": {
+      "f1_weighted": 0.8292,
+      "accuracy": 0.8296
+    },
+    "Random Forest": {
+      "f1_weighted": 0.8301,
+      "accuracy": 0.8307
+    },
+    "Linear SVM": {
+      "f1_weighted": 0.8179,
+      "accuracy": 0.8192
+    },
+    "Multinomial NB": {
+      "f1_weighted": 0.7382,
+      "accuracy": 0.7608
+    },
+    "Gradient Boosting": {
+      "f1_weighted": 0.8409,
+      "accuracy": 0.8411
+    },
+    "Stacking Ensemble": {
+      "f1_weighted": 0.843,
+      "accuracy": 0.8422
+    }
+  },
+  "per_class_f1": {
+    "age": 0.979,
+    "ethnicity": 0.9874,
+    "gender": 0.8681,
+    "not_cyberbullying": 0.5937,
+    "other_cyberbullying": 0.6528,
+    "religion": 0.961
+  },
+  "test_set_size": 9447,
+  "train_set_size": 37787
+}
